@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <form id="shortForm">
+
+            <label for="">URL : </label>
+            <input type="text" name="url" id="url">
+            <br>
+            <label for="">Alias : </label>
+            <input type="text" name="alias" id="alias" pattern="(?!.*[\s])[\w-]+">
+    
+            <br>
+            <button id="btn-submit">Short Url</button>
+    
+            <h4>Short Url : <a href="" id="result"></a></h4>
+            <h4>Riwayat Link Short</h4>
+            <div id="links">
+                
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
